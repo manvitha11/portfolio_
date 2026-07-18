@@ -3,12 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Certifications - Manvitha</title>
-  <link rel="stylesheet" href="style.css" />
-  <link rel="stylesheet" href="skills.css" />
+  <title>Certifications — Manvitha</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="certs.css"/>
 </head>
 <body>
-  <!-- Top Navigation -->
   <header class="top-nav">
     <div class="logo">PORTFOLIO</div>
     <nav>
@@ -16,6 +15,7 @@
         <li><a href="index.html">About</a></li>
         <li><a href="education.html">Education</a></li>
         <li><a href="projects.html">Projects</a></li>
+        <li><a href="publication.html">Publication</a></li>
         <li><a href="skills.html">Skills</a></li>
         <li><a href="certifications.html" class="active">Certifications</a></li>
         <li><a href="getintouch.html" class="consultant-btn">Get in Touch</a></li>
@@ -23,49 +23,61 @@
     </nav>
   </header>
 
-  <!-- Certifications Section -->
-  <section class="skill-section">
-    <div class="container">
+  <section class="certs-section">
+    <div class="section-header">
+      <span class="section-label">Credentials</span>
       <h1>My Certifications</h1>
+    </div>
 
-      <div class="skill-row">
-        <div class="skill-card">
-          <picture>
-            <img src="cert1.png" alt="AWS Certification" style="width: 100%; border-radius: 8px;" />
-          </picture>
+    <div class="certs-grid">
+
+      <div class="cert-card">
+        <div class="cert-img-wrap">
+          <img src="cert1.png" alt="AWS Certification" class="cert-img"/>
+        </div>
+        <div class="cert-body">
+          <span class="cert-issuer">Amazon Web Services</span>
           <h2>AWS Certified Cloud Practitioner</h2>
-          <p class="tech">Amazon Web Services</p>
-          <p>Validates foundational knowledge of AWS Cloud concepts, services, and terminology.</p>
+          <p>Validates foundational knowledge of AWS Cloud concepts, services, and terminology for cloud roles.</p>
         </div>
+      </div>
 
-        <div class="skill-card">
-          <picture>
-            <img src="cert2.png" alt="Red Hat Certification" style="width: 100%; border-radius: 8px;" />
-          </picture>
+      <div class="cert-card">
+        <div class="cert-img-wrap">
+          <img src="cert2.png" alt="Red Hat Certification" class="cert-img"/>
+        </div>
+        <div class="cert-body">
+          <span class="cert-issuer">Red Hat</span>
           <h2>Red Hat Certified System Administrator</h2>
-          <p class="tech">Red Hat Enterprise Linux</p>
-          <p>Demonstrates ability to perform essential system administration tasks on Red Hat Linux systems.</p>
+          <p>Demonstrates ability to perform essential system administration tasks on Red Hat Enterprise Linux.</p>
         </div>
+      </div>
 
-        <div class="skill-card">
-          <picture>
-            <img src="cert3.png" alt="Coursera Certification" style="width: 100%; border-radius: 8px;" />
-          </picture>
+      <div class="cert-card">
+        <div class="cert-img-wrap">
+          <img src="cert3.png" alt="Full Stack Certification" class="cert-img"/>
+        </div>
+        <div class="cert-body">
+          <span class="cert-issuer">Coursera / IBM</span>
           <h2>Full Stack Development</h2>
-          <p class="tech">Coursera / IBM</p>
-          <p>Covered front-end, back-end, databases, DevOps, and agile development practices.</p>
+          <p>Covered front-end, back-end, databases, DevOps, and agile development practices from IBM.</p>
         </div>
+      </div>
 
-        <div class="skill-card">
-          <picture>
-            <img src="cert4.png" alt="Google Cloud Certification" style="width: 100%; border-radius: 8px;" />
-          </picture>
+      <div class="cert-card">
+        <div class="cert-img-wrap">
+          <img src="cert4.png" alt="Google Cloud Certification" class="cert-img"/>
+        </div>
+        <div class="cert-body">
+          <span class="cert-issuer">Google Cloud</span>
           <h2>Google Cloud Essentials</h2>
-          <p class="tech">Google Cloud Platform</p>
           <p>Introduced to key GCP services and how to deploy and manage applications using GCP tools.</p>
         </div>
       </div>
+
     </div>
   </section>
+
+  <footer>Designed &amp; built by <span>Javvaji Mokshagna Manvitha</span> · 2023</footer>
 </body>
 </html>
